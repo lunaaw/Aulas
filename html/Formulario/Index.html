@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <h1>Trabalhando com formularios</h1>
+<p>Formulario simples</p>
+    <form action="cadastro.php" method="post"><!--começo do formulario e as tags mandam as informaçoes para o servidor-->
+        <p><label for="inome">Nome:</label><!--campo do nome-->
+            <input type="text" nome="nome" id="inome"><!--tag pra colocar a barra de informaçoes-->
+        </p>
+        <p>
+            <label for="email_id">E-mail</E-mail></label>:
+            <input type="email" nome="email" id="email_id">
+        </p>
+        <p>
+            <label for="senha_id">Senha</label>
+            <input type="password" name="senha" id="senha_id">
+
+        </p>
+        <input type="submit" value="enviar">
+    </form>
+
+    <hr>
+    <h1> Formulario de cadastro</h1>
+
+    <form action="" method="post">
+        <label for="nome_id">
+
+<!--botão de opção(radio), só permite marcar um-->
+<p>Cor favorita</p>
+    <input type="radio" name="ivermelho" id="ivermelho">
+    <label for="ivermelho">vermelho</label>
+    <input type="radio" name="iazul" id="iazul">
+    <label for="iazul">Azul</label>
+    <select name="" id="">
+        
+
+        <option value="SP">São Paulo</option>
+        <option value="">corinthias</option>
+    
+
+
+
+    
+</body>
+</html>

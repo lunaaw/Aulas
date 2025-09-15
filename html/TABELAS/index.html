@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+</head>
+
+<body>
+    <h1>Construindo uma tabela</h1>
+    <!--
+        Table = Tabela
+        Table row = Linha de tabela
+        Table data = Dado da célula
+    -->
+
+
+    <table border="1" width="50%" ><!--table border coloca linhas na tabela e o width ajusta o tamanho, sempre com %-->
+        <tr><!--os itens da tabela sempre dentro do tr-->
+            <td>Nome</td>
+            <td>Sobrenome</td>
+            <td>Gosto Musical</td>
+            <td>carro</td>
+        </tr>
+        <tr>
+            <td>Geovanna</td>
+            <td>Luna</td>
+            <td>ecletico</td>
+        </tr>
+        <tr>
+            <td>Guilerme</td>
+            <td>Almeida</td>
+            <td>boombap</td>
+        </tr>
+        <tr>
+            <td>Vinicius</td>
+            <td>Nogueira</td>
+            <td>Trap</td>
+        </tr>
+    </table><!--fim da tabela -->
+    <p>Separando tabela</p>
+    <!--
+    table
+        caption
+        Thead
+            tr,th,td (TR serve pra colocar um dado na tabela ou se entender melhor adicionar uma nova linha e o TD é só um codigo normal)
+        Tbody
+            tr,th,td
+        tfoot
+            tr,th,td
+
+            Mesclar coluno = colspan
+            Mesclar linha = rowspan
+    -->
+   
+    <table border="2" width="50%">
+        <caption>Dinheiro poupado em 2026 </caption><!--titulo da tabela-->
+        <thead>
+            <tr>
+                <th>mês</th><!--th é o cabesario-->
+                <th>Poupança</th>
+                <th>Mesclando células</th>
+            </tr>
+        </thead>
+         <tbody>
+            <tr>
+                <td>Janeiro</td>
+                <td>R$700</td>
+                <td>700</td>
+            </tr>
+            <tr>
+                <td>Fevereiro</td>
+                <td>R$600</td>
+                <td>600</td>
+            </tr>
+            <tr>
+                
+                <td>Março</td>
+                 
+                <td colspan="2">Mesclando</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+</body>
+
+</html>
